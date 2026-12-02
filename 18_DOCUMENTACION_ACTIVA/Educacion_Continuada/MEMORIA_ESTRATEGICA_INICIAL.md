@@ -22,3 +22,7 @@ Los cinco calendarios se preservan byte a byte en el paquete; su aprobación edi
 
 ## Cierre y deuda
 Consultar ESTADO_Y_CONTINUIDAD.md para deuda activa y acciones. No se verificó integración anterior de calendarios; no se tocó Entrevista 4. Cierre conceptual y producción del paquete alcanzados; cierre Git pendiente de evidencia local/remota y autorización de fusión. Punto de retorno: verificar paquete y activar prompt maestro; próxima línea sugerida, preparar B01 mientras se recupera memoria 2026S1. No se impone prioridad definitiva.
+
+## Adenda de cierre del 1 de diciembre de 2026
+
+El corte inicial precedente se conserva como registro histórico, no como estado vigente. El paquete fue incorporado con verificación SHA-256, registrado en aa555fe y fusionado mediante PR #25 en f2218497, bajo AHE G-CDF-EC-01. La CI automática no aplica según los nueve workflows inspeccionados. La ruta propuesta se materializó en main. La recuperación anterior no fue localizada; la denominación PH y condiciones institucionales siguen abiertas. El informe ejecutivo y balance de deuda se consolidan en la [bitácora de cierre](../Cierres_Reportes/Bitacoras/2026-12-01_Bitacora_Cierre_CDF_EC_v1_0.md). Consultar el estado actualizado antes de reanudar.
